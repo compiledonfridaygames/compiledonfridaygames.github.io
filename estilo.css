@@ -1,0 +1,24 @@
+/* Estilo de la web del estudio: los mismos colores y letra que el juego. */
+@font-face { font-family: "Fredoka"; src: url("fuentes/Fredoka.ttf"); font-weight: 300 700; font-display: swap; }
+@font-face { font-family: "SpaceMono"; src: url("fuentes/SpaceMono-Bold.ttf"); font-weight: 700; font-display: swap; }
+
+:root { --fondo: #cdebf5; --ventana: #fff8e7; --tinta: #1b1a2e; --titulo: #2b2a6b; --acento: #b8401b; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fondo); color: var(--tinta); font-family: "Fredoka", system-ui, sans-serif;
+  font-size: 18px; line-height: 1.55; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+.ventana { background: var(--ventana); border: 3px solid var(--tinta); border-radius: 16px;
+  box-shadow: 0 5px 0 var(--tinta); margin-bottom: 28px; overflow: hidden; }
+.ventana > h1, .ventana > h2.barra { margin: 0; background: var(--titulo); color: #fff; padding: 10px 20px;
+  font-size: 1.35rem; }
+.ventana > .cuerpo { padding: 8px 20px 16px; }
+h2 { font-size: 1.15rem; margin: 1.4em 0 0.3em; color: var(--titulo); }
+a { color: var(--acento); }
+.logo { display: block; width: 100%; max-width: 560px; height: auto; margin: 0 auto 28px; }
+.juego { display: flex; gap: 18px; align-items: flex-start; }
+.juego img { width: 120px; height: 120px; border-radius: 24px; border: 3px solid var(--tinta); flex: none; }
+.titulo-juego { font-family: "SpaceMono", monospace; font-size: 1.6rem; margin: 0 0 4px; color: var(--titulo); }
+/* El nombre del juego: en la letra normal, la "I" parece una "l". */
+.j { font-family: "SpaceMono", monospace; font-size: 0.95em; }
+footer { text-align: center; font-size: 0.9rem; }
+@media (max-width: 520px) { .juego { flex-direction: column; align-items: center; text-align: center; } }
