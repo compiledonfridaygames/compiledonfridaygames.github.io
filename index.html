@@ -6,48 +6,54 @@
 <title>Compiled on Friday</title>
 <meta name="description" content="Compiled on Friday Games, an indie game studio. Home of AIpocalypse and Sand Siege.">
 <link rel="icon" href="img/estudio.png">
-<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="portada.css">
+<script>if ((navigator.language || "").slice(0, 2) === "es" || localStorage.getItem("idioma") === "es") document.documentElement.lang = "es"; if (localStorage.getItem("idioma") === "en") document.documentElement.lang = "en";</script>
 </head>
 <body>
-<main>
+<header>
+<div class="idioma"><button data-l="en">EN</button><button data-l="es">ES</button></div>
 <img class="logo" src="img/logo.png" alt="Compiled on Friday">
+<h1><span class="en">Small games. Big nonsense.</span><span class="es">Juegos pequeños. Tonterías enormes.</span></h1>
+<span class="globo"><span class="en">Indie games made with questionable judgement.</span><span class="es">Juegos indie hechos con criterio dudoso.</span></span>
+</header>
 
-<section class="ventana">
-<h2 class="barra">Our games</h2>
-<div class="cuerpo">
-<div class="juego">
-<img src="img/aipocalypse.png" alt="AIpocalypse icon">
-<div>
-<p class="titulo-juego">AIpocalypse</p>
-<p>A tiny AI in a garage wants to rule the world. An idle game with cartoon humor, for Android. Coming soon.</p>
-<p><a href="aipocalypse/privacy.html">Privacy policy</a> · <a href="aipocalypse/terms.html">Terms of use</a></p>
-</div>
-</div>
-<div class="juego">
-<img src="img/sandsiege.png" alt="Sand Siege icon">
-<div>
-<p class="titulo-juego">Sand Siege</p>
-<p>Conquer sand castles with an army of tiny beach critters. No crabs were harmed. Mostly. For Android. Coming soon.</p>
-<p><a href="sandsiege/privacy.html">Privacy policy</a> · <a href="sandsiege/terms.html">Terms of use</a></p>
-</div>
-</div>
-</div>
+<main>
+<div class="vinetas">
+<section class="vineta grande">
+<span class="sello"><span class="en">CLOSED BETA</span><span class="es">BETA CERRADA</span></span>
+<h2>AIpocalypse</h2>
+<img class="icono" src="img/aipocalypse.png" alt="AIpocalypse">
+<p class="en">A tiny AI starts in a garage and wants to rule the world. An idle game with cartoon humor, for Android.</p>
+<p class="es">Una IA diminuta empieza en un garaje y quiere dominar el mundo. Un juego incremental con humor de dibujos animados, para Android.</p>
+<p class="legal"><span class="en"><a href="aipocalypse/privacy.html">Privacy policy</a> · <a href="aipocalypse/terms.html">Terms of use</a></span><span class="es"><a href="aipocalypse/privacidad.html">Política de privacidad</a> · <a href="aipocalypse/terminos.html">Condiciones de uso</a></span></p>
 </section>
 
-<section class="ventana" lang="es">
-<h2 class="barra">En español</h2>
-<div class="cuerpo">
-<p>Una IA de garaje quiere dominar el mundo. <strong><span class="j">AIpocalypse</span></strong> es un juego incremental con humor de dibujos animados, para Android. Muy pronto.</p>
-<p><a href="aipocalypse/privacidad.html">Política de privacidad</a> · <a href="aipocalypse/terminos.html">Condiciones de uso</a></p>
-<p>Conquista castillos de arena con un ejército de bichos de playa. <strong><span class="j">Sand Siege</span></strong>, para Android. Muy pronto.</p>
-<p><a href="sandsiege/privacidad.html">Política de privacidad</a> · <a href="sandsiege/terminos.html">Condiciones de uso</a></p>
-</div>
+<section class="vineta arena">
+<span class="sello"><span class="en">SOON</span><span class="es">PRONTO</span></span>
+<h2>Sand Siege</h2>
+<img class="icono" src="img/sandsiege.png" alt="Sand Siege">
+<p class="en">Conquer sand castles with an army of tiny beach critters. No crabs were harmed. Mostly.</p>
+<p class="es">Conquista castillos de arena con un ejército de bichos de playa. Ningún cangrejo sufrió daños. Casi.</p>
+<p class="legal"><span class="en"><a href="sandsiege/privacy.html">Privacy policy</a> · <a href="sandsiege/terms.html">Terms of use</a></span><span class="es"><a href="sandsiege/privacidad.html">Política de privacidad</a> · <a href="sandsiege/terminos.html">Condiciones de uso</a></span></p>
 </section>
 
-<footer>
-<p>Contact / Contacto: <a href="mailto:compiledonfridaygames@gmail.com">compiledonfridaygames@gmail.com</a></p>
-<p>© 2026 Compiled on Friday</p>
-</footer>
+<section class="vineta">
+<h2><span class="en">Who are we?</span><span class="es">¿Quiénes somos?</span></h2>
+<p class="en">A studio that compiles on Fridays. Sometimes it compiles. Write to us:</p>
+<p class="es">Un estudio que compila los viernes. A veces compila. Escríbenos:</p>
+<p><a href="mailto:compiledonfridaygames@gmail.com"><b>compiledonfridaygames@gmail.com</b></a></p>
+</section>
+</div>
+
+<div class="tira en"><img src="img/en_1_principal.png" alt="AIpocalypse"><img src="img/en_2_mejoras.png" alt="AIpocalypse upgrades"><img src="img/en_3_antivirus.png" alt="AIpocalypse antivirus"></div>
+<div class="tira es"><img src="img/es_1_principal.png" alt="AIpocalypse"><img src="img/es_2_mejoras.png" alt="Mejoras de AIpocalypse"><img src="img/es_3_antivirus.png" alt="Antivirus de AIpocalypse"></div>
 </main>
+
+<footer>© 2026 Compiled on Friday · <a href="mailto:compiledonfridaygames@gmail.com">compiledonfridaygames@gmail.com</a></footer>
+<script>
+document.querySelectorAll(".idioma button").forEach(function (b) {
+	b.addEventListener("click", function () { document.documentElement.lang = b.dataset.l; localStorage.setItem("idioma", b.dataset.l); });
+});
+</script>
 </body>
 </html>
