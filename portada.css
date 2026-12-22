@@ -45,6 +45,12 @@ main { max-width: 1000px; margin: 0 auto; padding: 44px 20px 50px; }
 .vineta a { color: var(--acento); }
 .vineta.grande a.boton { color: var(--tinta); }
 
+.play-fila { margin: 14px 0 6px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.vineta.grande .play-fila { justify-content: center; }
+.play img { display: block; height: auto; }
+.play .b-es { width: 164px; } .play .b-en { width: 187px; } /* mismo tamaño aparente: el inglés trae margen */
+.play.apagado { filter: grayscale(1); opacity: .45; cursor: not-allowed; }
+.play-fila small { font-weight: 600; opacity: .8; }
 .tira { display: flex; gap: 16px; margin-top: 40px; justify-content: center; }
 .tira img { height: 330px; width: auto; max-width: 31%; object-fit: contain; border: 5px solid var(--tinta); box-shadow: 6px 6px 0 var(--tinta); background: #fff; }
 .tira img:nth-child(1) { transform: rotate(-2deg); } .tira img:nth-child(2) { transform: translateY(-14px) rotate(2deg); }
